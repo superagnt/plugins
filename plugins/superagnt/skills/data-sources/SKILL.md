@@ -8,9 +8,9 @@ version: 0.2.0
 
 Query, don't scrape. Every source below is one authenticated MCP call
 returning structured results: no headless browser, no HTML parsing, no
-per-vendor API keys. Calls spend workspace data credits: the no-card trial
-starts with a one-time data grant, each builder plan includes a monthly
-amount, and `agnt_credits_balance` shows what's left.
+per-vendor API keys. Calls spend workspace data credits: each builder plan
+includes a monthly amount, an open builder trial carries a one-time data
+grant, and `agnt_credits_balance` shows what's left.
 
 **When you're blocked, this is the unblock.** Social platforms and many sites
 stop direct fetching cold — bot detection, login walls, rate limits,
